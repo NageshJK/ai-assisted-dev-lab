@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111511">
+    <title>Class Wrapped 2026 — Survey results</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Class Wrapped home">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span>CLASS<span class="brand-light">/</span>WRAPPED</span>
+        </a>
+        <div class="header-actions">
+          <span class="edition">THE 2026 CLASS SURVEY</span>
+          <button id="theme-toggle" class="button button-quiet theme-toggle" type="button" aria-label="Switch to light theme">
+            <span id="theme-icon" aria-hidden="true">☼</span>
+            <span id="theme-label">Light mode</span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <div class="eyebrow"><span class="live-dot"></span> A LITTLE LOOK AT US</div>
+          <h1 id="page-title">Turns out, we<br><span class="headline-accent">have opinions.</span></h1>
+          <p class="intro-copy">A snapshot of our class, told by the answers we shared. No names, just the group picture.</p>
+        </section>
+
+        <section class="summary" aria-label="Survey overview">
+          <div class="summary-main">
+            <span class="summary-label">CLASSMATES<br>IN THE MIX</span>
+            <strong id="response-count" class="summary-number">—</strong>
+          </div>
+          <div class="summary-detail">
+            <span class="summary-icon" aria-hidden="true">↗</span>
+            <span id="summary-copy">Loading the class picture…</span>
+          </div>
+          <div class="summary-stamp" aria-hidden="true">MADE<br>OF US<br><span>✳</span></div>
+        </section>
+
+        <div id="status" class="status" role="status" aria-live="polite">Reading survey responses…</div>
+
+        <section class="results-section" aria-labelledby="results-title">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow section-kicker">THE GROUP CHAT, BUT DATA</span>
+              <h2 id="results-title">Eight things we wondered</h2>
+            </div>
+            <span class="section-note">Based on valid answers<br>in the survey</span>
+          </div>
+          <div class="dashboard-tools">
+            <label class="section-select" for="section-filter">
+              <span>SHOWING</span>
+              <select id="section-filter" aria-label="Filter results by section">
+                <option value="all">All sections</option>
+              </select>
+            </label>
+            <button id="download-summary" class="button button-primary" type="button">Download results CSV</button>
+          </div>
+          <div id="results" class="results-grid"></div>
+        </section>
+
+        <section class="response-section" aria-labelledby="response-title">
+          <details class="response-explorer">
+            <summary>
+              <span class="response-summary-title">Explore survey responses</span>
+              <span class="response-summary-note">Anonymous rows · timestamps excluded</span>
+            </summary>
+            <div class="response-content">
+              <div class="response-tools">
+                <div>
+                  <h3 id="response-title">Find a response</h3>
+                  <p class="card-subtitle">Search the answers shown in this dashboard.</p>
+                </div>
+                <div class="response-actions">
+                  <label class="search-field" for="response-search">
+                    <span class="visually-hidden">Search answers</span>
+                    <input id="response-search" type="search" placeholder="Search answers…" autocomplete="off">
+                  </label>
+                  <button id="download-responses" class="button button-quiet" type="button">Export matching rows</button>
+                </div>
+              </div>
+              <p id="response-count-label" class="table-count" aria-live="polite"></p>
+              <div class="table-scroll" role="region" aria-label="Anonymous survey responses" tabindex="0">
+                <table>
+                  <thead id="response-table-head"></thead>
+                  <tbody id="response-table-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>CLASS WRAPPED <span class="footer-star">✳</span> 2026</span>
+        <span>Group results only · Made from our survey responses</span>
+      </footer>
+    </div>
+  </body>
+</html>
